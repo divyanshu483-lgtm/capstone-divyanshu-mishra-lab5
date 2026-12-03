@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f46e5"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs>
+<rect width="640" height="420" rx="24" fill="url(#g)"/>
+<circle cx="520" cy="70" r="46" fill="#ffffff" opacity="0.18"/>
+<circle cx="80" cy="350" r="60" fill="#ffffff" opacity="0.12"/>
+<rect x="90" y="90" width="300" height="200" rx="14" fill="#ffffff"/>
+<rect x="90" y="90" width="300" height="34" rx="14" fill="#1e293b"/>
+<circle cx="112" cy="107" r="6" fill="#f87171"/><circle cx="134" cy="107" r="6" fill="#fbbf24"/><circle cx="156" cy="107" r="6" fill="#34d399"/>
+<polygon points="215,150 215,225 285,188" fill="#4f46e5"/>
+<rect x="110" y="248" width="260" height="10" rx="5" fill="#e2e8f0"/>
+<rect x="110" y="266" width="180" height="10" rx="5" fill="#e2e8f0"/>
+<rect x="410" y="120" width="140" height="86" rx="12" fill="#ffffff"/>
+<text x="430" y="156" font-family="Arial" font-size="15" fill="#334155">Live Class</text>
+<text x="430" y="182" font-family="Arial" font-size="20" font-weight="bold" fill="#4f46e5">2,450 online</text>
+<rect x="410" y="226" width="140" height="86" rx="12" fill="#ffffff"/>
+<text x="430" y="262" font-family="Arial" font-size="15" fill="#334155">Certificate</text>
+<text x="430" y="288" font-family="Arial" font-size="20" font-weight="bold" fill="#0891b2">Verified ✓</text>
+<rect x="110" y="316" width="200" height="52" rx="12" fill="#f59e0b"/>
+<text x="132" y="349" font-family="Arial" font-size="18" font-weight="bold" fill="#ffffff">Start Learning →</text>
+</svg>
