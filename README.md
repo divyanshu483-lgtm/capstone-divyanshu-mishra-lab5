@@ -60,7 +60,5 @@ Semantic elements used throughout: `<header>`, `<nav>`, `<main>`, `<section>`, `
 │   ├── course-uiux.svg
 │   ├── course-data.svg
 │   └── course-marketing.svg
-├── screenshot-desktop.png
-├── screenshot-mobile.png
 └── README.md
 ```
